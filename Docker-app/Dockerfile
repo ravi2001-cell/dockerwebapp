@@ -1,7 +1,15 @@
-FROM tomcat:8-jre11
+FROM tomcat:9-jdk21
+
 RUN rm -rf /usr/local/tomcat/webapps/*
+
 COPY target/*.war /usr/local/tomcat/webapps/ROOT.war
+
 CMD ["catalina.sh", "run"]
+
+# FROM tomcat:8-jre11
+# RUN rm -rf /usr/local/tomcat/webapps/*
+# COPY target/*.war /usr/local/tomcat/webapps/ROOT.war
+# CMD ["catalina.sh", "run"]
 
 
 #this is a comment 1
