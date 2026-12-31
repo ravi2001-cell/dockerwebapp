@@ -2,14 +2,14 @@ version: "3.9"
 
 services:
   devopsdb:
-    image: rkdocker1800/ptb:db
+    image: rkdocker1800/ptb:db-v1
     ports:
       - "3306:3306"
     networks:
       - mynetwork
 
   application:
-    image: rkdocker1800/ptb:app
+    image: rkdocker1800/ptb:app-v1
     ports:
       - "1111:8080"
     networks:
